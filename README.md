@@ -1,4 +1,4 @@
-# The Soul
+# Balatro Seed Analyzer
 An online seed analyzer for Balatro. 
 
 ## Usage
